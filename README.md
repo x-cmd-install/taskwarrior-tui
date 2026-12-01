@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 6 | 2 | 1 | 0 | 16 |
-| last60d | 2026-10-01 | 0 | 10 | 2 | 1 | 0 | 20 |
-| 90d | 2026-09-01 | 0 | 15 | 2 | 2 | 1 | 26 |
-| last180d | 2026-06-03 | 0 | 23 | 7 | 4 | 6 | 33 |
-| 360d | 2025-12-05 | 9 | 103 | 8 | 12 | 17 | 116 |
-| last720d | 2024-12-10 | 10 | 113 | 9 | 20 | 34 | 128 |
+| 30d | 2026-11-01 | 0 | 5 | 2 | 1 | 0 | 16 |
+| last60d | 2026-10-02 | 0 | 10 | 2 | 1 | 0 | 20 |
+| 90d | 2026-09-02 | 0 | 15 | 2 | 2 | 1 | 26 |
+| last180d | 2026-06-04 | 0 | 23 | 7 | 4 | 6 | 33 |
+| 360d | 2025-12-06 | 9 | 103 | 8 | 12 | 17 | 116 |
+| last720d | 2024-12-11 | 10 | 113 | 9 | 20 | 34 | 128 |
 
 ## Release assets
 
@@ -86,18 +86,6 @@ Lowest-scoring checks:
 | [taskwarrior-tui-x86_64-unknown-linux-musl.tar.gz](https://github.com/kdheepak/taskwarrior-tui/releases/download/v0.27.0/taskwarrior-tui-x86_64-unknown-linux-musl.tar.gz) | 6.8 MiB | `native/linux/x64/musl` |
 | [taskwarrior-tui.deb](https://github.com/kdheepak/taskwarrior-tui/releases/download/v0.27.0/taskwarrior-tui.deb) | 4.6 MiB | `other` |
 
-## Distribution status
-
-Reported by **25** distros on [repology.org](https://repology.org/project/taskwarrior-tui). **14** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.27.0` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Nix unstable | `0.27.0` | ✅ latest |
-| Void | `0.25.4` | ⚠️ outdated |
-| Alpine edge | `0.27.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for taskwarrior-tui lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `taskwarrior-tui` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -107,4 +95,4 @@ Install metadata for taskwarrior-tui lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:47:39Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:09:13Z._
