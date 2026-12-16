@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 2 | 2 | 1 | 0 | 2 |
-| last60d | 2026-10-16 | 0 | 7 | 2 | 1 | 0 | 18 |
-| 90d | 2026-09-16 | 0 | 12 | 2 | 1 | 0 | 23 |
-| last180d | 2026-06-18 | 0 | 23 | 7 | 4 | 6 | 33 |
-| 360d | 2025-12-20 | 8 | 102 | 8 | 12 | 16 | 114 |
-| last720d | 2024-12-25 | 10 | 113 | 8 | 20 | 32 | 128 |
+| 30d | 2026-11-16 | 0 | 2 | 2 | 1 | 0 | 2 |
+| last60d | 2026-10-17 | 0 | 7 | 2 | 1 | 0 | 18 |
+| 90d | 2026-09-17 | 0 | 12 | 2 | 1 | 0 | 23 |
+| last180d | 2026-06-19 | 0 | 23 | 6 | 4 | 5 | 33 |
+| 360d | 2025-12-21 | 8 | 102 | 8 | 12 | 16 | 114 |
+| last720d | 2024-12-26 | 10 | 113 | 8 | 20 | 32 | 128 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for taskwarrior-tui lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:05:38Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:53:23Z._
