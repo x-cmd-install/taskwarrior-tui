@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.27.0` (2026-04-09)
-- **Last commit**: 2026-11-22
+- **Last commit**: 2026-12-24
 - **Assets in release**: 16
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 172 · **Merged PRs**: 389 · **Open PRs**: 12 · **Closed issues**: 231 · **Open issues**: 114 · **Commits**: 1578
+- **Releases**: 172 · **Merged PRs**: 391 · **Open PRs**: 10 · **Closed issues**: 231 · **Open issues**: 114 · **Commits**: 1580
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 4 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 6 | 4 | 1 | 0 | 17 |
-| 90d | 2026-09-25 | 0 | 10 | 4 | 1 | 0 | 20 |
-| last180d | 2026-06-27 | 0 | 23 | 7 | 5 | 2 | 33 |
-| 360d | 2025-12-29 | 8 | 101 | 10 | 12 | 15 | 114 |
-| last720d | 2025-01-03 | 10 | 113 | 10 | 21 | 30 | 128 |
+| 30d | 2026-11-25 | 0 | 2 | 2 | 0 | 0 | 2 |
+| last60d | 2026-10-26 | 0 | 8 | 2 | 1 | 0 | 19 |
+| 90d | 2026-09-26 | 0 | 12 | 2 | 1 | 0 | 22 |
+| last180d | 2026-06-28 | 0 | 25 | 5 | 5 | 2 | 35 |
+| 360d | 2025-12-30 | 8 | 103 | 8 | 12 | 15 | 116 |
+| last720d | 2025-01-04 | 10 | 114 | 8 | 21 | 29 | 130 |
 
 ## Release assets
 
@@ -86,18 +86,6 @@ Lowest-scoring checks:
 | [taskwarrior-tui-x86_64-unknown-linux-musl.tar.gz](https://github.com/kdheepak/taskwarrior-tui/releases/download/v0.27.0/taskwarrior-tui-x86_64-unknown-linux-musl.tar.gz) | 6.8 MiB | `native/linux/x64/musl` |
 | [taskwarrior-tui.deb](https://github.com/kdheepak/taskwarrior-tui/releases/download/v0.27.0/taskwarrior-tui.deb) | 4.6 MiB | `other` |
 
-## Distribution status
-
-Reported by **30** distros on [repology.org](https://repology.org/project/taskwarrior-tui). **18** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.27.0` | ✅ latest |
-| Homebrew | `0.27.0` | ✅ latest |
-| Nix unstable | `0.27.0` | ✅ latest |
-| Void | `0.25.4` | ⚠️ outdated |
-| Alpine edge | `0.27.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for taskwarrior-tui lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `taskwarrior-tui` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -107,4 +95,4 @@ Install metadata for taskwarrior-tui lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:27:43Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:35:27Z._
