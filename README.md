@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,167 · **Forks**: 121 · **Open issues**: 345 · **Contributors**: 48
+- **Stars**: 2,168 · **Forks**: 120 · **Open issues**: 345 · **Contributors**: 48
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 2 | 2 | 0 | 0 | 2 |
-| last60d | 2026-10-26 | 0 | 8 | 2 | 1 | 0 | 19 |
-| 90d | 2026-09-26 | 0 | 12 | 2 | 1 | 0 | 22 |
-| last180d | 2026-06-28 | 0 | 25 | 5 | 5 | 2 | 35 |
-| 360d | 2025-12-30 | 8 | 103 | 8 | 12 | 15 | 116 |
-| last720d | 2025-01-04 | 10 | 114 | 8 | 21 | 29 | 130 |
+| 30d | 2026-11-26 | 0 | 2 | 2 | 0 | 0 | 2 |
+| last60d | 2026-10-27 | 0 | 8 | 2 | 1 | 0 | 19 |
+| 90d | 2026-09-27 | 0 | 12 | 2 | 1 | 0 | 22 |
+| last180d | 2026-06-29 | 0 | 25 | 5 | 5 | 2 | 35 |
+| 360d | 2025-12-31 | 8 | 103 | 8 | 12 | 15 | 116 |
+| last720d | 2025-01-05 | 10 | 114 | 8 | 21 | 29 | 129 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for taskwarrior-tui lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:35:27Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:19:53Z._
