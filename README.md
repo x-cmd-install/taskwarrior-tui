@@ -14,11 +14,11 @@ x install taskwarrior-tui
 
 ## Code insight
 
-Total: **15,014** lines of code across **28** files in the top 5 languages.
+Total: **15,015** lines of code across **28** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 7,961 | 2,597 | 747 | 21 |
+| Rust | 7,962 | 2,597 | 747 | 21 |
 | Json | 6,787 | 0 | 0 | 3 |
 | Bash | 75 | 0 | 3 | 1 |
 | Toml | 54 | 0 | 7 | 2 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.27.0` (2026-04-09)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-26
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 2,168 · **Forks**: 120 · **Open issues**: 345 · **Contributors**: 48
+- **Stars**: 2,169 · **Forks**: 121 · **Open issues**: 346 · **Contributors**: 49
 
 ## Totals (cumulative)
 
-- **Releases**: 172 · **Merged PRs**: 391 · **Open PRs**: 10 · **Closed issues**: 231 · **Open issues**: 114 · **Commits**: 1580
+- **Releases**: 172 · **Merged PRs**: 392 · **Open PRs**: 10 · **Closed issues**: 231 · **Open issues**: 115 · **Commits**: 1581
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 2 | 2 | 0 | 0 | 2 |
-| last60d | 2026-10-27 | 0 | 8 | 2 | 1 | 0 | 19 |
-| 90d | 2026-09-27 | 0 | 12 | 2 | 1 | 0 | 22 |
-| last180d | 2026-06-29 | 0 | 25 | 5 | 5 | 2 | 35 |
-| 360d | 2025-12-31 | 8 | 103 | 8 | 12 | 15 | 116 |
-| last720d | 2025-01-05 | 10 | 114 | 8 | 21 | 29 | 129 |
+| 30d | 2026-11-27 | 0 | 3 | 2 | 0 | 1 | 3 |
+| last60d | 2026-10-28 | 0 | 9 | 2 | 1 | 1 | 19 |
+| 90d | 2026-09-28 | 0 | 13 | 2 | 1 | 1 | 23 |
+| last180d | 2026-06-30 | 0 | 26 | 5 | 5 | 3 | 36 |
+| 360d | 2026-01-01 | 8 | 104 | 8 | 12 | 16 | 117 |
+| last720d | 2025-01-06 | 10 | 115 | 8 | 21 | 30 | 130 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for taskwarrior-tui lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:19:53Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:07:57Z._
