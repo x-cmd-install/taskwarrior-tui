@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.27.0` (2026-04-09)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-27
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 2,169 · **Forks**: 121 · **Open issues**: 346 · **Contributors**: 49
+- **Stars**: 2,169 · **Forks**: 124 · **Open issues**: 346 · **Contributors**: 49
 
 ## Totals (cumulative)
 
-- **Releases**: 172 · **Merged PRs**: 392 · **Open PRs**: 10 · **Closed issues**: 231 · **Open issues**: 115 · **Commits**: 1581
+- **Releases**: 172 · **Merged PRs**: 394 · **Open PRs**: 13 · **Closed issues**: 231 · **Open issues**: 115 · **Commits**: 1583
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 3 | 2 | 0 | 1 | 3 |
-| last60d | 2026-10-28 | 0 | 9 | 2 | 1 | 1 | 19 |
-| 90d | 2026-09-28 | 0 | 13 | 2 | 1 | 1 | 23 |
-| last180d | 2026-06-30 | 0 | 26 | 5 | 5 | 3 | 36 |
-| 360d | 2026-01-01 | 8 | 104 | 8 | 12 | 16 | 117 |
-| last720d | 2025-01-06 | 10 | 115 | 8 | 21 | 30 | 130 |
+| 30d | 2026-11-28 | 0 | 5 | 5 | 0 | 1 | 5 |
+| last60d | 2026-10-29 | 0 | 11 | 5 | 1 | 1 | 21 |
+| 90d | 2026-09-29 | 0 | 15 | 5 | 1 | 1 | 25 |
+| last180d | 2026-07-01 | 0 | 28 | 8 | 5 | 3 | 38 |
+| 360d | 2026-01-02 | 8 | 106 | 11 | 12 | 16 | 119 |
+| last720d | 2025-01-07 | 10 | 117 | 11 | 21 | 30 | 132 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for taskwarrior-tui lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:07:57Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:03:33Z._
