@@ -26,11 +26,11 @@ x install taskwarrior-tui
 
 ## OpenSSF Scorecard 评分
 
-总评分: **4 / 10**
+总评分: **4.3 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (2/10) — Found 4/14 approved changesets -- score normalized to 2
+- **Code-Review** (2/10) — Found 5/17 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -48,22 +48,22 @@ x install taskwarrior-tui
 
 ## 流行度
 
-- **Star**: 2,171 · **Fork**: 124 · **开放 issue**: 346 · **贡献者**: 51
+- **Star**: 2,171 · **Fork**: 125 · **开放 issue**: 346 · **贡献者**: 51
 
 ## 累计统计
 
-- **发布数**: 172 · **已合并 PR**: 395 · **开放 PR**: 12 · **已关闭 issue**: 231 · **开放 issue**: 115 · **提交数**: 1585
+- **发布数**: 172 · **已合并 PR**: 395 · **开放 PR**: 13 · **已关闭 issue**: 231 · **开放 issue**: 115 · **提交数**: 1585
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 6 | 4 | 0 | 1 | 7 |
-| last60d | 2026-10-31 | 0 | 12 | 4 | 1 | 1 | 23 |
-| 90d | 2026-10-01 | 0 | 16 | 4 | 1 | 1 | 27 |
-| last180d | 2026-07-03 | 0 | 29 | 7 | 5 | 2 | 40 |
-| 360d | 2026-01-04 | 8 | 107 | 10 | 12 | 16 | 121 |
-| last720d | 2025-01-09 | 10 | 118 | 10 | 21 | 29 | 134 |
+| 30d | 2026-12-01 | 0 | 6 | 5 | 0 | 1 | 7 |
+| last60d | 2026-11-01 | 0 | 11 | 5 | 1 | 1 | 23 |
+| 90d | 2026-10-02 | 0 | 16 | 5 | 1 | 1 | 27 |
+| last180d | 2026-07-04 | 0 | 29 | 8 | 5 | 2 | 40 |
+| 360d | 2026-01-05 | 8 | 107 | 11 | 12 | 16 | 121 |
+| last720d | 2025-01-10 | 10 | 118 | 11 | 21 | 29 | 134 |
 
 ## Release 资产
 
@@ -95,4 +95,4 @@ taskwarrior-tui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/i
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T06:55:09Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T06:57:06Z._
