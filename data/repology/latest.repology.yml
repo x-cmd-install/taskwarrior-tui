@@ -1,36 +1,3 @@
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: taskwarrior-tui
-  binname: taskwarrior-tui
-  visiblename: taskwarrior-tui
-  version: 0.27.0
-  origversion: 0.27.0-1
-  status: newest
-  summary: A terminal user interface for taskwarrior
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: taskwarrior-tui
-  binname: taskwarrior-tui
-  visiblename: taskwarrior-tui
-  version: 0.27.0
-  origversion: 0.27.0-1
-  status: newest
-  summary: A terminal user interface for taskwarrior
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: taskwarrior-tui
-  binname: taskwarrior-tui
-  visiblename: taskwarrior-tui
-  version: 0.27.0
-  origversion: 0.27.0-1
-  status: newest
-  summary: A terminal user interface for taskwarrior
-  licenses:
-    - MIT
 - repo: alpine_3_24
   subrepo: community
   srcname: taskwarrior-tui
@@ -253,6 +220,39 @@
     - MIT
   categories:
     - office
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: taskwarrior-tui
+  binname: taskwarrior-tui
+  visiblename: taskwarrior-tui
+  version: 0.27.0
+  origversion: 0.27.0-1
+  status: newest
+  summary: A terminal user interface for taskwarrior
+  licenses:
+    - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: taskwarrior-tui
+  binname: taskwarrior-tui
+  visiblename: taskwarrior-tui
+  version: 0.27.0
+  origversion: 0.27.0-1
+  status: newest
+  summary: A terminal user interface for taskwarrior
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: taskwarrior-tui
+  binname: taskwarrior-tui
+  visiblename: taskwarrior-tui
+  version: 0.27.0
+  origversion: 0.27.0-1
+  status: newest
+  summary: A terminal user interface for taskwarrior
+  licenses:
+    - MIT
 - repo: nix_stable_24_05
   srcname: taskwarrior-tui
   visiblename: taskwarrior-tui
